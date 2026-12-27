@@ -20,7 +20,7 @@
         </repository>
         <repository>
             <id>rosewood-repo</id>
-            <url>https://repo.rosewooddev.io/repository/public-repo/</url>
+            <url>https://repo.rosewooddev.io/repository/public/</url>
         </repository>
     </repositories>
 
