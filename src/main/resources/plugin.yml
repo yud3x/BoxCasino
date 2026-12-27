@@ -1,0 +1,11 @@
+name: BoxCasino
+version: 1.0.0
+main: ru.boxpvp.casino.BoxCasinoPlugin
+api-version: '1.21'
+depend: [PlayerPoints]
+commands:
+  casino:
+    description: Открыть меню BoxPvP Казино
+    aliases: [cas, bet, cf]
+    usage: /casino [cf <ставка>]
+    
